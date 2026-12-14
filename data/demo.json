@@ -1,0 +1,66 @@
+{
+  "pelanggan": [
+    {
+      "id": "PLG0001",
+      "nama": "Ayu Demo",
+      "telepon": "0000-0000-0001",
+      "alamat": "Blok Contoh 1"
+    },
+    {
+      "id": "PLG0002",
+      "nama": "Bima Demo",
+      "telepon": "0000-0000-0002",
+      "alamat": "Blok Contoh 2"
+    },
+    {
+      "id": "PLG0003",
+      "nama": "Citra Demo",
+      "telepon": "0000-0000-0003",
+      "alamat": "Blok Contoh 3"
+    }
+  ],
+  "pesanan": [
+    {
+      "id": "ORD0001",
+      "pelanggan_id": "PLG0001",
+      "layanan": "Cuci Setrika",
+      "berat": 3.0,
+      "total_biaya": 21000,
+      "status": "Diproses",
+      "tanggal": "2026-11-16 09:15",
+      "catatan": "Pisahkan pakaian putih",
+      "lunas": false
+    },
+    {
+      "id": "ORD0002",
+      "pelanggan_id": "PLG0002",
+      "layanan": "Cuci Kering",
+      "berat": 2.5,
+      "total_biaya": 12500,
+      "status": "Siap Diambil",
+      "tanggal": "2026-11-16 10:20",
+      "catatan": "",
+      "lunas": true
+    },
+    {
+      "id": "ORD0003",
+      "pelanggan_id": "PLG0003",
+      "layanan": "Express",
+      "berat": 1.5,
+      "total_biaya": 18000,
+      "status": "Diterima",
+      "tanggal": "2026-11-16 11:05",
+      "catatan": "Selesai hari ini",
+      "lunas": false
+    }
+  ],
+  "transaksi": [
+    {
+      "id": "TRX0001",
+      "pesanan_id": "ORD0002",
+      "jumlah": 12500,
+      "metode": "QRIS",
+      "tanggal": "2026-11-16 10:30"
+    }
+  ]
+}

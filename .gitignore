@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+*.lock
+*.tmp
+data/sesi_demo.json

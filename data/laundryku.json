@@ -1,0 +1,34 @@
+{
+  "pelanggan": [
+    {
+      "id": "PLG0001",
+      "nama": "gerald",
+      "telepon": "08567766776554",
+      "alamat": "gs"
+    }
+  ],
+  "pesanan": [
+    {
+      "id": "ORD0001",
+      "pelanggan_id": "PLG0001",
+      "layanan": "Express",
+      "berat": 5.0,
+      "total_biaya": 60000,
+      "status": "Diterima",
+      "tanggal": "2026-12-13 13:38",
+      "catatan": "",
+      "lunas": true,
+      "ambil_mulai": "2026-12-13 16:38",
+      "ambil_sampai": "2026-12-13 17:38"
+    }
+  ],
+  "transaksi": [
+    {
+      "id": "TRX0001",
+      "pesanan_id": "ORD0001",
+      "jumlah": 60000,
+      "metode": "QRIS",
+      "tanggal": "2026-12-13 13:39"
+    }
+  ]
+}
